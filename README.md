@@ -1,6 +1,6 @@
 # Programming Portfolio
 
-A collection of programming projects demonstrating proficiency in functional programming (F#) and Python.
+A collection of programming projects demonstrating proficiency in functional programming (F#) and Python. These are things i built during my Programming and Problem Solving course at the University of Copenhagen.
 
 ## Projects
 
